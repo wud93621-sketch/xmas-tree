@@ -61,7 +61,7 @@ function frame(ms){
  ctx.globalCompositeOperation='source-over';
  const bg=ctx.createRadialGradient(W/2,H*.45,0,W/2,H*.45,Math.max(W,H)*.8);bg.addColorStop(0,'#0d1430');bg.addColorStop(1,'#02030a');
  ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
- const S=Math.min(W*.9,H*.62),cx=W/2,top=H*.12,base=top+S,RAD=S*.42,FOC=S*2.2;
+ const S=Math.min(W*.9,H*.54),cx=W/2,top=H*.09,base=top+S,RAD=S*.42,FOC=S*2.2;
  ctx.globalCompositeOperation='lighter';
  for(const p of pts){
   if(p.t>grow)continue;
